@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-04 07:31:12 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-04 08:31:17 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -3150,6 +3150,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 7.8 GiB, BTN网络从此Peer获取流量: 0 B
 60.188.119.104/31
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 7.2 GiB, BTN网络从此Peer获取流量: 0 B
+61.177.172.136/30
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 44.7 GiB, BTN网络从此Peer获取流量: 0 B
 114.86.53.115
 # untrusted-ips.txt
@@ -3187,6 +3190,37 @@
 # multi-dial.txt
 # qb467 刷流
 123.156.68.0/23
+
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 1693.97% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 21.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+43.163.1.94
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 12502.90% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 16.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+58.216.63.75
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 1943.38% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 71.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+59.25.157.198
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 638.45% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 21.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+79.120.10.11
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 402.21% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 40.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+114.97.146.215
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 1860.30% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 25.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+209.200.239.7
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 330.12% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 17.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+240e:390:1a7e:1600::/56
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 368.07% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+240e:3a5:3e33::/56
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 402.32% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+240e:3b1:cdd2:a600::/56
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 511.29% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 16.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+2a03:4000:3f:300::/56
 
 # [Merged Comment]
 # geoip-blacklist.txt
@@ -3229,28 +3263,25 @@
 121.235.0.0/16
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 754, 种子: 17, 对方从报告者下载(to_peer_traffic): 6.983486958828508 TiB, 最近观测: 2026-12-04T00:50:35.171Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 694, 种子: 16, 对方从报告者下载(to_peer_traffic): 6.619385653224526 TiB, 最近观测: 2026-12-04T00:50:35.171Z
 51.255.70.13
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 55, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.046722361586035 TiB, 最近观测: 2026-12-03T19:08:47.034Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 49, 种子: 1, 对方从报告者下载(to_peer_traffic): 871.5050164181739 GiB, 最近观测: 2026-12-03T19:08:47.034Z
 120.230.99.102
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 216, 种子: 1, 对方从报告者下载(to_peer_traffic): 897.3532104492188 GiB, 最近观测: 2026-12-03T16:05:23.645Z
-123.112.17.3
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 1100, 种子: 11, 对方从报告者下载(to_peer_traffic): 9.384946329957526 TiB, 最近观测: 2026-12-04T02:33:37.463Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 1041, 种子: 11, 对方从报告者下载(to_peer_traffic): 9.133419571882769 TiB, 最近观测: 2026-12-04T02:33:37.463Z
 209.159.159.126
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 8, 连接记录: 1093, 种子: 32, 对方从报告者下载(to_peer_traffic): 20.76561572290848 TiB, 最近观测: 2026-12-04T06:24:31.128Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 10, 连接记录: 1034, 种子: 29, 对方从报告者下载(to_peer_traffic): 20.36982006340531 TiB, 最近观测: 2026-12-04T07:06:55.346Z
 2001:41d0:700:b00::/56
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 11, 连接记录: 795, 种子: 22, 对方从报告者下载(to_peer_traffic): 8.434745998324614 TiB, 最近观测: 2026-12-04T01:17:55.622Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 11, 连接记录: 737, 种子: 22, 对方从报告者下载(to_peer_traffic): 8.01716324800418 TiB, 最近观测: 2026-12-04T01:17:55.622Z
 2001:41d0:1008:1200::/56
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 572, 种子: 23, 对方从报告者下载(to_peer_traffic): 3.441611288952118 TiB, 最近观测: 2026-12-03T19:52:46.504Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 511, 种子: 17, 对方从报告者下载(to_peer_traffic): 3.081623131244669 TiB, 最近观测: 2026-12-03T19:52:46.504Z
 240c:ca02:1140:7600::/56
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 1129, 种子: 12, 对方从报告者下载(to_peer_traffic): 14.98330970229199 TiB, 最近观测: 2026-12-04T02:33:37.466Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 1070, 种子: 10, 对方从报告者下载(to_peer_traffic): 14.5862589043527 TiB, 最近观测: 2026-12-04T02:33:37.466Z
 2604:a00:50:100::/56
 
 # [Merged Comment]
@@ -3270,31 +3301,6 @@
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 4, BTN网络发送到此Peer流量: 11.8 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 8, 不信任票数: 8, 合并记录数量: 4, BTN网络发送到此Peer流量: 18.7 GiB, BTN网络从此Peer获取流量: 0 B
 58.222.33.0/24
-
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 1943.38% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 71.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-59.25.157.198
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 638.45% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 21.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-79.120.10.11
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 402.21% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 40.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-114.97.146.215
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 1112.04% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-209.200.239.7
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 330.12% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 17.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-240e:390:1a7e:1600::/56
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 368.07% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-240e:3a5:3e33::/56
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 402.32% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-240e:3b1:cdd2:a600::/56
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 511.29% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 16.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-2a03:4000:3f:300::/56
 
 # 恶意 Aria2 IP 地址
 # 222 个吸血唯一地址
