@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-05 03:31:16 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-05 04:31:13 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -3193,6 +3193,9 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 35.6 GiB, BTN网络从此Peer获取流量: 0 B
 240e:b8f:2df5:6300::/56
+# untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 2.3 GiB, BTN网络从此Peer获取流量: 0 B
+2a0a:e340:1001:400::/56
 
 # [Merged Comment]
 # 恶意流量 IDC 地址黑名单 IPv4
@@ -3312,10 +3315,10 @@
 61.177.172.0/23
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 13, 连接记录: 533, 种子: 41, 对方从报告者下载(to_peer_traffic): 958.8516066316519 GiB, 最近观测: 2026-12-05T02:50:13.845Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 13, 连接记录: 549, 种子: 40, 对方从报告者下载(to_peer_traffic): 1.097368588761129 TiB, 最近观测: 2026-12-05T03:18:46.472Z
 106.117.10.22
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 359, 种子: 1, 对方从报告者下载(to_peer_traffic): 972.146916775033 GiB, 最近观测: 2026-12-05T02:54:31.986Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 373, 种子: 1, 对方从报告者下载(to_peer_traffic): 1002.834172634408 GiB, 最近观测: 2026-12-05T03:37:29.07Z
 115.171.40.125
 
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
