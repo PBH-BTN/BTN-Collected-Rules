@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-06 16:31:13 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-06 17:31:13 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # geoip-blacklist.txt
@@ -3087,7 +3087,6 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 8.0 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 5.8 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 4.2 GiB, BTN网络从此Peer获取流量: 0 B
 115.238.201.0/24
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 14.1 GiB, BTN网络从此Peer获取流量: 0 B
@@ -3114,12 +3113,6 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 3.6 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:359f:fe00::/56
-# untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 3.7 GiB, BTN网络从此Peer获取流量: 0 B
-240e:f7:c000:300::/56
-# untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 8.4 GiB, BTN网络从此Peer获取流量: 0 B
-2a02:6ea0:fa12::/56
 
 # [Merged Comment]
 # 恶意流量 IDC 地址黑名单 IPv4
@@ -3242,16 +3235,16 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 15, 种子: 1, 对方从报告者下载(to_peer_traffic): 925.3850231170654 GiB, 最近观测: 2026-12-05T18:34:07.442Z
 95.173.206.10
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 240, 种子: 1, 对方从报告者下载(to_peer_traffic): 999.2094232607627 GiB, 最近观测: 2026-12-06T15:57:17.715Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 263, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.174542214912435 TiB, 最近观测: 2026-12-06T16:57:21.44Z
 106.37.122.45
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 8, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.02461451292038 TiB, 最近观测: 2026-12-05T18:08:28.079Z
 113.76.181.38
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 6, 连接记录: 528, 种子: 6, 对方从报告者下载(to_peer_traffic): 869.3798418287188 GiB, 最近观测: 2026-12-06T15:56:07.37Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 6, 连接记录: 544, 种子: 6, 对方从报告者下载(to_peer_traffic): 898.1354614952579 GiB, 最近观测: 2026-12-06T16:47:55.46Z
 121.228.192.243
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 235, 种子: 1, 对方从报告者下载(to_peer_traffic): 905.4122180007398 GiB, 最近观测: 2026-12-06T08:05:25.271Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 230, 种子: 1, 对方从报告者下载(to_peer_traffic): 904.0526902666315 GiB, 最近观测: 2026-12-06T08:05:25.271Z
 124.77.41.192
 
 # [Merged Comment]
