@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-06 07:31:10 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-06 08:31:14 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # geoip-blacklist.txt
@@ -3169,9 +3169,6 @@
 # [Sparkle3 过量下载在线分析]  过量下载比率: 2227.79% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 30.7 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 209.200.239.7
 # overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 368.07% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-240e:3a5:3e33::/56
-# overdownload-ips.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 402.32% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 240e:3b1:cdd2:a600::/56
 # overdownload-ips.txt
@@ -3226,6 +3223,9 @@
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 8, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.02461451292038 TiB, 最近观测: 2026-12-05T18:08:28.079Z
 113.76.181.38
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 391, 种子: 1, 对方从报告者下载(to_peer_traffic): 887.8166903518141 GiB, 最近观测: 2026-12-06T07:49:23.396Z
+124.77.41.192
 
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 112.87.174.0/24
