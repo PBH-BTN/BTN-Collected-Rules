@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-09 21:31:14 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-09 22:31:19 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # geoip-blacklist.txt
@@ -3087,13 +3087,13 @@
 220.180.184.0/24
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # multi-dial.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # qBittorrent/4.6.7 刷流 福建泉州
 36.250.249.0/24
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # multi-dial.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # qb467 刷流
 123.156.68.0/23
 
@@ -3101,7 +3101,7 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 77, 种子: 1, 对方从报告者下载(to_peer_traffic): 872.8188946768642 GiB, 最近观测: 2026-12-09T17:05:16.382Z
 42.5.98.249
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 8, 连接记录: 312, 种子: 23, 对方从报告者下载(to_peer_traffic): 848.9163318574429 GiB, 最近观测: 2026-12-09T18:03:55.381Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 8, 连接记录: 298, 种子: 23, 对方从报告者下载(to_peer_traffic): 848.8923848122358 GiB, 最近观测: 2026-12-09T18:03:55.381Z
 112.24.162.167
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 10, 种子: 1, 对方从报告者下载(to_peer_traffic): 830.2256978489458 GiB, 最近观测: 2026-12-09T20:19:04.871Z
@@ -3113,7 +3113,7 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 18, 种子: 1, 对方从报告者下载(to_peer_traffic): 908.5715540777893 GiB, 最近观测: 2026-12-09T20:46:20.852Z
 124.77.41.192
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 329, 种子: 1, 对方从报告者下载(to_peer_traffic): 997.1217724243184 GiB, 最近观测: 2026-12-09T08:09:02.446Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 327, 种子: 1, 对方从报告者下载(to_peer_traffic): 997.0909801879902 GiB, 最近观测: 2026-12-09T08:09:02.446Z
 240e:332:fc8:ca00::/56
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 11, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.004263453204657 TiB, 最近观测: 2026-12-09T10:43:25.377Z
@@ -3154,25 +3154,25 @@
 240e:b67:3115:4300::/56
 
 # [Merged Comment]
-# geoip-blacklist.txt
 # concurrent-downloads-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+# geoip-blacklist.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 93, 标记人数: 97, BTN 网络发送到此 Peer 的总流量: 320.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 49.76.0.0/16
 # [Merged Comment]
-# geoip-blacklist.txt
 # concurrent-downloads-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+# geoip-blacklist.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 80, BTN 网络发送到此 Peer 的总流量: 230.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 180.112.0.0/15
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 58.216.29.0/24
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 183.131.116.0/24
 
 # [Merged Comment]
@@ -3264,14 +3264,14 @@
 61.147.208.0/20
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
+# multi-dial.txt
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 # 恶意 Aria2 IP 地址
 # overdownload-ips.txt
-# multi-dial.txt
+# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
 # 224 个吸血唯一地址
 # [Sparkle3 过量下载在线分析]  过量下载比率: 709.15% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 44.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
 61.160.192.0/18
 
 # [Merged Comment]
@@ -3299,11 +3299,11 @@
 221.229.52.0/24
 
 # [Merged Comment]
-# geoip-blacklist.txt
 # concurrent-downloads-ips.txt
+# geoip-blacklist.txt
 # overdownload-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 84, 标记人数: 87, BTN 网络发送到此 Peer 的总流量: 254.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 # [Sparkle3 过量下载在线分析]  过量下载比率: 515.60% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 114.223.0.0/16
 
@@ -3325,8 +3325,8 @@
 221.228.128.0/18
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 # AS58461.txt
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
