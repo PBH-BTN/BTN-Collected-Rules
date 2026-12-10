@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-10 05:31:12 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-10 06:31:13 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # geoip-blacklist.txt
@@ -427,9 +427,6 @@
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 45.124.80.0/22
-# geoip-blacklist.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-49.66.0.0/16
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 49.78.2.0/24
@@ -1794,9 +1791,6 @@
 180.103.96.0/22
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-180.112.0.0/15
-# geoip-blacklist.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 180.208.128.0/17
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
@@ -2320,9 +2314,6 @@
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 222.191.120.0/21
-# geoip-blacklist.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-222.191.128.0/17
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 223.2.120.0/21
@@ -3090,59 +3081,75 @@
 220.180.184.0/24
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # multi-dial.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # qBittorrent/4.6.7 刷流 福建泉州
 36.250.249.0/24
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # multi-dial.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # qb467 刷流
 123.156.68.0/23
 
 # concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 102, 标记人数: 57, BTN 网络发送到此 Peer 的总流量: 1.1 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 94, 标记人数: 45, BTN 网络发送到此 Peer 的总流量: 751.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
 42.103.52.15
 # concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 115, 标记人数: 23, BTN 网络发送到此 Peer 的总流量: 3.0 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 120, 标记人数: 23, BTN 网络发送到此 Peer 的总流量: 3.2 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 100.34.141.103
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 208, 标记人数: 14, BTN 网络发送到此 Peer 的总流量: 4.2 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-111.198.224.222
 # concurrent-downloads-ips.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 88, 标记人数: 23, BTN 网络发送到此 Peer 的总流量: 1.5 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 112.24.98.157
 # concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 171, 标记人数: 74, BTN 网络发送到此 Peer 的总流量: 3.4 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 95, 标记人数: 42, BTN 网络发送到此 Peer 的总流量: 1.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 113.2.190.159
 # concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 140, 标记人数: 37, BTN 网络发送到此 Peer 的总流量: 3.5 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 139, 标记人数: 42, BTN 网络发送到此 Peer 的总流量: 2.4 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-2408:8239:2901:1300::/56
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 128, 标记人数: 23, BTN 网络发送到此 Peer 的总流量: 1.9 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+222.188.89.146
 # concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 10, BTN 网络发送到此 Peer 的总流量: 1018.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 10, BTN 网络发送到此 Peer 的总流量: 1018.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
 2600:4040:79c8:d400::/56
 
 # [Merged Comment]
-# geoip-blacklist.txt
 # concurrent-downloads-ips.txt
+# geoip-blacklist.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 82, BTN 网络发送到此 Peer 的总流量: 262.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 213.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+49.66.0.0/16
+# [Merged Comment]
+# concurrent-downloads-ips.txt
+# geoip-blacklist.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 81, BTN 网络发送到此 Peer 的总流量: 198.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 49.76.0.0/16
+# [Merged Comment]
+# concurrent-downloads-ips.txt
+# geoip-blacklist.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 93, 标记人数: 100, BTN 网络发送到此 Peer 的总流量: 300.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 86, BTN 网络发送到此 Peer 的总流量: 301.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 250.1 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 143.1 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+180.112.0.0/15
+# [Merged Comment]
+# concurrent-downloads-ips.txt
+# geoip-blacklist.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 94, 标记人数: 104, BTN 网络发送到此 Peer 的总流量: 299.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+222.191.128.0/17
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 58.216.29.0/24
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 183.131.116.0/24
 
 # [Merged Comment]
-# overdownload-ips.txt
 # untrusted-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 646.91% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 40.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# overdownload-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 17.1 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 8.0 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 8.1 GiB, BTN网络从此Peer获取流量: 260.3 MiB
@@ -3151,6 +3158,7 @@
 # [Sparkle3 不受信任投票] 封禁计数: 8, 不信任票数: 8, 合并记录数量: 4, BTN网络发送到此Peer流量: 12.9 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 9, 不信任票数: 9, 合并记录数量: 8, BTN网络发送到此Peer流量: 15.0 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 8, 不信任票数: 8, 合并记录数量: 4, BTN网络发送到此Peer流量: 18.7 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 过量下载在线分析]  过量下载比率: 646.91% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 40.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 58.222.33.0/24
 
 # untrusted-ips.txt
@@ -3237,19 +3245,19 @@
 61.147.208.0/20
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
-# Datacenter qBittorrent/4.6.7
-# 恶意 Aria2 IP 地址
-# overdownload-ips.txt
 # multi-dial.txt
-# 224 个吸血唯一地址
-# [Sparkle3 过量下载在线分析]  过量下载比率: 709.15% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 44.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
+# 恶意 Aria2 IP 地址
 # 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
+# [Sparkle3 过量下载在线分析]  过量下载比率: 709.15% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 44.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# 224 个吸血唯一地址
 61.160.192.0/18
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # untrusted-ips.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # [Sparkle3 不受信任投票] 封禁计数: 10, 不信任票数: 10, 合并记录数量: 4, BTN网络发送到此Peer流量: 10.8 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 4.7 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 7, 合并记录数量: 4, BTN网络发送到此Peer流量: 14.3 GiB, BTN网络从此Peer获取流量: 0 B
@@ -3261,10 +3269,10 @@
 61.177.172.0/23
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 7, 连接记录: 238, 种子: 18, 对方从报告者下载(to_peer_traffic): 840.5655641695484 GiB, 最近观测: 2026-12-09T23:12:31.958Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 7, 连接记录: 235, 种子: 18, 对方从报告者下载(to_peer_traffic): 831.8301119040698 GiB, 最近观测: 2026-12-09T23:12:31.958Z
 112.24.162.167
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 6, 种子: 1, 对方从报告者下载(to_peer_traffic): 828.1961415745317 GiB, 最近观测: 2026-12-09T20:19:04.871Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 5, 种子: 1, 对方从报告者下载(to_peer_traffic): 827.4087422825396 GiB, 最近观测: 2026-12-09T20:19:04.871Z
 112.248.1.47
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 18, 种子: 1, 对方从报告者下载(to_peer_traffic): 908.5715540777893 GiB, 最近观测: 2026-12-09T20:46:20.852Z
@@ -3285,22 +3293,16 @@
 221.229.52.0/24
 
 # [Merged Comment]
-# geoip-blacklist.txt
 # overdownload-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+# geoip-blacklist.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 515.60% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 114.223.0.0/16
 # [Merged Comment]
-# geoip-blacklist.txt
 # overdownload-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-# [Sparkle3 过量下载在线分析]  过量下载比率: 738.05% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 22.2 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-180.114.0.0/16
-# [Merged Comment]
 # geoip-blacklist.txt
-# overdownload-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 # [Sparkle3 过量下载在线分析]  过量下载比率: 3627.92% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.7 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 221.228.128.0/18
 
 # overdownload-ips.txt
@@ -3308,18 +3310,27 @@
 124.72.55.154
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
+# concurrent-downloads-ips.txt
+# geoip-blacklist.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 738.05% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 22.2 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 91, BTN 网络发送到此 Peer 的总流量: 133.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
+180.114.0.0/16
+
+# [Merged Comment]
 # Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
 # AS58461.txt
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
 
 # [Merged Comment]
-# geoip-blacklist.txt
-# 恶意 Aria2 IP 地址
 # overdownload-ips.txt
-# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
-# 12851 个吸血唯一地址 - 江苏省 IDC 机房段
+# 恶意 Aria2 IP 地址
+# geoip-blacklist.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 471.62% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 23.2 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# 12851 个吸血唯一地址 - 江苏省 IDC 机房段
+# Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
 240e:978::/30
 
