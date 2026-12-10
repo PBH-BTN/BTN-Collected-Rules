@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-10 19:31:11 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-10 20:31:14 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # massive-download.txt
@@ -8,8 +8,8 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 143, 种子: 3, 对方从报告者下载(to_peer_traffic): 1.022429081885093 TiB, 最近观测: 2026-12-10T16:07:24.425Z
 61.185.179.44
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 5, 种子: 1, 对方从报告者下载(to_peer_traffic): 827.4087422825396 GiB, 最近观测: 2026-12-09T20:19:04.871Z
-112.248.1.47
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 22, 种子: 1, 对方从报告者下载(to_peer_traffic): 849.7097373530269 GiB, 最近观测: 2026-12-10T19:47:14.349Z
+122.4.121.117
 
 # geoip-blacklist.txt
 # Sparkle3 GeoIP 城市黑名单 | CN 江苏省 / 无锡市
@@ -3223,9 +3223,7 @@
 115.238.201.0/24
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 4, BTN网络发送到此Peer流量: 13.8 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 7.4 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 19.8 GiB, BTN网络从此Peer获取流量: 0 B
-116.148.193.0/24
+116.148.193.240/30
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 6.4 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 7, 合并记录数量: 4, BTN网络发送到此Peer流量: 30.2 GiB, BTN网络从此Peer获取流量: 0 B
