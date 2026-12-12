@@ -2,8 +2,6 @@
 
 由 BTN 网络统计分析和维护的 BitTorrent 恶意/疑似恶意 IP 地址集合。
 
-![page-views](https://raw.githubusercontent.com/PBH-BTN/views-counter/refs/heads/master/svg/792975044/badge.svg)
-
 > [!NOTE]
 > 自 2024/08/21 起，大部分规则现在由 BTN 服务器直接生成更新，更新数据仅包含最近 45 天的活跃数据。当超过 45 天 IP 不活动时，将从列表中自动移除。
 
