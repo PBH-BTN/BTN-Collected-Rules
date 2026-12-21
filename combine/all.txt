@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-21 12:31:21 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-21 13:31:19 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -52,8 +52,6 @@
 # 恶意流量 IDC 地址黑名单 IPv4
 101.69.214.0/24
 # 恶意流量 IDC 地址黑名单 IPv4
-101.70.158.0/24
-# 恶意流量 IDC 地址黑名单 IPv4
 110.85.5.0/24
 # 恶意流量 IDC 地址黑名单 IPv4
 112.29.66.0/24
@@ -85,13 +83,10 @@
 # [Merged Comment]
 # multi-dial.txt
 # 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
 # qBittorrent/4.6.7 刷流 福建泉州
+# [Sparkle3 过量下载在线分析]  过量下载比率: 32624.56% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 70.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 36.250.249.0/24
-# [Merged Comment]
-# multi-dial.txt
-# 恶意流量 IDC 地址黑名单 IPv4
-# qb467 刷流
-123.156.68.0/23
 
 # concurrent-downloads-ips.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 116, 标记人数: 108, BTN 网络发送到此 Peer 的总流量: 867.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
@@ -255,14 +250,11 @@
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.1 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.251.74
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.1 GiB, BTN网络从此Peer获取流量: 0 B
-126.206.168.94
-# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 334, 不信任票数: 6, 合并记录数量: 2, BTN网络发送到此Peer流量: 121.8 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 2.2 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 75, 不信任票数: 11, 合并记录数量: 4, BTN网络发送到此Peer流量: 45.5 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 不受信任投票] 封禁计数: 88, 不信任票数: 11, 合并记录数量: 4, BTN网络发送到此Peer流量: 56.5 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 7, 合并记录数量: 2, BTN网络发送到此Peer流量: 6.3 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 11, 不信任票数: 11, 合并记录数量: 8, BTN网络发送到此Peer流量: 12.7 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 不受信任投票] 封禁计数: 12, 不信任票数: 12, 合并记录数量: 8, BTN网络发送到此Peer流量: 13.4 GiB, BTN网络从此Peer获取流量: 0 B
 183.131.211.0/24
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.8 GiB, BTN网络从此Peer获取流量: 0 B
@@ -381,18 +373,34 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 5.0 GiB, BTN网络从此Peer获取流量: 0 B
 61.177.172.0/23
 
+# [Merged Comment]
+# 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 27505.14% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 59.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+101.70.158.0/24
+
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 102, 种子: 3, 对方从报告者下载(to_peer_traffic): 976.8256275150928 GiB, 最近观测: 2026-12-21T11:04:12.584Z
 106.32.142.64
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 188, 种子: 2, 对方从报告者下载(to_peer_traffic): 841.9382889606059 GiB, 最近观测: 2026-12-21T11:57:12.8Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 187, 种子: 2, 对方从报告者下载(to_peer_traffic): 836.5068246200681 GiB, 最近观测: 2026-12-21T12:02:52.601Z
 112.117.65.7
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 6, 连接记录: 2833, 种子: 5, 对方从报告者下载(to_peer_traffic): 910.0073275407775 GiB, 最近观测: 2026-12-21T11:44:17.471Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 6, 连接记录: 2839, 种子: 5, 对方从报告者下载(to_peer_traffic): 910.0214876970275 GiB, 最近观测: 2026-12-21T12:52:02.573Z
 114.37.74.84
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 283, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.045504823327064 TiB, 最近观测: 2026-12-21T07:05:24.934Z
 119.164.19.153
+
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 16949.54% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 21.2 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+112.0.164.130
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 3778.28% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 19.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+114.224.123.30
+# overdownload-ips.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 648.74% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+240e:3a0:3c03:5800::/56
 
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 112.87.174.0/24
@@ -405,12 +413,11 @@
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 221.229.52.0/24
 
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 3778.28% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 19.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-114.224.123.30
-# overdownload-ips.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 648.74% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-240e:3a0:3c03:5800::/56
+# [Merged Comment]
+# multi-dial.txt
+# 恶意流量 IDC 地址黑名单 IPv4
+# qb467 刷流
+123.156.68.0/23
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
