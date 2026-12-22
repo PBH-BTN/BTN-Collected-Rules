@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-22 22:31:18 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-22 23:31:15 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -333,13 +333,6 @@
 # [Sparkle3 过量下载在线分析]  过量下载比率: 778.72% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.4 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 218.90.127.165
 
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 160, 种子: 1, 对方从报告者下载(to_peer_traffic): 956.1435516737404 GiB, 最近观测: 2026-12-22T02:10:32.278Z
-112.24.194.224
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 65, 种子: 3, 对方从报告者下载(to_peer_traffic): 856.4008260285481 GiB, 最近观测: 2026-12-22T20:03:14.88Z
-218.82.10.22
-
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 112.87.174.0/24
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
@@ -356,6 +349,13 @@
 # 恶意流量 IDC 地址黑名单 IPv4
 # qb467 刷流
 123.156.68.0/23
+
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 237, 种子: 2, 对方从报告者下载(to_peer_traffic): 833.7515944521874 GiB, 最近观测: 2026-12-22T22:38:09.389Z
+171.13.149.49
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 65, 种子: 3, 对方从报告者下载(to_peer_traffic): 856.4008260285481 GiB, 最近观测: 2026-12-22T20:03:14.88Z
+218.82.10.22
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
