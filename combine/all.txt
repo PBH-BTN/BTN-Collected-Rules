@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-22 00:31:21 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-22 01:31:29 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -130,11 +130,11 @@
 220.180.184.0/24
 
 # [Merged Comment]
+# overdownload-ips.txt
 # multi-dial.txt
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
-# qBittorrent/4.6.7 刷流 福建泉州
 # [Sparkle3 过量下载在线分析]  过量下载比率: 32624.56% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 70.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# qBittorrent/4.6.7 刷流 福建泉州
 36.250.249.0/24
 
 # [Merged Comment]
@@ -319,14 +319,14 @@
 240e:978::/30
 
 # [Merged Comment]
+# overdownload-ips.txt
+# 恶意 Aria2 IP 地址
 # multi-dial.txt
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
-# 恶意 Aria2 IP 地址
-# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
 # [Sparkle3 过量下载在线分析]  过量下载比率: 352.38% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # 224 个吸血唯一地址
+# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
 61.160.192.0/18
 
 # [Merged Comment]
@@ -339,8 +339,8 @@
 61.177.172.0/23
 
 # [Merged Comment]
-# 恶意流量 IDC 地址黑名单 IPv4
 # overdownload-ips.txt
+# 恶意流量 IDC 地址黑名单 IPv4
 # [Sparkle3 过量下载在线分析]  过量下载比率: 27505.14% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 59.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 101.70.158.0/24
 
@@ -351,7 +351,7 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 166, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.021713964993068 TiB, 最近观测: 2026-12-21T21:01:09.662Z
 114.236.124.187
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 283, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.045504823327064 TiB, 最近观测: 2026-12-21T07:05:24.934Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 243, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.018563523888588 TiB, 最近观测: 2026-12-21T07:05:24.934Z
 119.164.19.153
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 46, 种子: 3, 对方从报告者下载(to_peer_traffic): 1.337075085904871 TiB, 最近观测: 2026-12-21T17:01:39.422Z
@@ -388,9 +388,9 @@
 123.156.68.0/23
 
 # [Merged Comment]
+# AS58461.txt
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
-# AS58461.txt
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
 
