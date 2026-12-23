@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-23 10:31:20 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-23 11:31:16 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -361,13 +361,14 @@
 # [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.7 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.59.125
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 7, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 7.5 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.9 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.59.158
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 11.2 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.4 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.9 GiB, BTN网络从此Peer获取流量: 0 B
-218.73.192.0/24
+218.73.192.171
+# untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 11.2 GiB, BTN网络从此Peer获取流量: 0 B
+218.73.192.214/31
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 2.3 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:3514:b600::/56
@@ -389,6 +390,22 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.1 GiB, BTN网络从此Peer获取流量: 0 B
 2a02:6ea0:fa12::/56
+
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 214, 种子: 1, 对方从报告者下载(to_peer_traffic): 865.2266240585595 GiB, 最近观测: 2026-12-23T10:57:05.388Z
+61.98.236.90
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 291, 种子: 1, 对方从报告者下载(to_peer_traffic): 895.2068754537031 GiB, 最近观测: 2026-12-23T08:03:57.284Z
+125.52.80.227
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 238, 种子: 2, 对方从报告者下载(to_peer_traffic): 833.7605357775465 GiB, 最近观测: 2026-12-22T23:13:43.165Z
+171.13.149.49
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 102, 种子: 2, 对方从报告者下载(to_peer_traffic): 1.197231182250106 TiB, 最近观测: 2026-12-23T08:02:47.28Z
+186.247.47.247
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 66, 种子: 4, 对方从报告者下载(to_peer_traffic): 856.4008351163938 GiB, 最近观测: 2026-12-23T02:35:16.168Z
+218.82.10.22
 
 # 恶意 Aria2 IP 地址
 # 222 个吸血唯一地址
@@ -458,19 +475,6 @@
 # 恶意流量 IDC 地址黑名单 IPv4
 # qb467 刷流
 123.156.68.0/23
-
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 291, 种子: 1, 对方从报告者下载(to_peer_traffic): 895.2068754537031 GiB, 最近观测: 2026-12-23T08:03:57.284Z
-125.52.80.227
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 238, 种子: 2, 对方从报告者下载(to_peer_traffic): 833.7605357775465 GiB, 最近观测: 2026-12-22T23:13:43.165Z
-171.13.149.49
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 105, 种子: 2, 对方从报告者下载(to_peer_traffic): 1.204695144089783 TiB, 最近观测: 2026-12-23T08:02:47.28Z
-186.247.47.247
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 66, 种子: 4, 对方从报告者下载(to_peer_traffic): 856.4008351163938 GiB, 最近观测: 2026-12-23T02:35:16.168Z
-218.82.10.22
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
