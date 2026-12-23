@@ -64,6 +64,7 @@ Sparkle 服务端每隔 1 小时就会自动更新此仓库中的对应规则文
 * `geoip-blacklist.txt` 【BTN更新】同步 BTN 上的 GeoIP 黑名单 IP 地址列表，通常是因为区域网络被极大量恶意流量占用且对网络正面贡献微乎其微
 * `malicious-aria2.txt` 包含部分 Aria2 恶意活动常出现网络段
 * `massive-download.txt` 【BTN更新】包含短时间内产生大量下载活动的 IP 地址
+* `manual-rules.txt` 【BTN更新】由 BTN 的管理员、协助管理员手动加入封禁规则的 IP 地址
 * `multi-dial.txt` 由人工维护的恶意 IP 地址列表
 * `overdownload-ips.txt` 【BTN更新】包含存在对单一种子的下载量远超过种子本身体积的活动的 IP 地址
 * `untrusted-ips.txt` 【BTN更新】同步 BTN 网络上分析确认不可信的 IP 地址
