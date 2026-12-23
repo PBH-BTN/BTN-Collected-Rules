@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-23 15:31:26 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-23 16:31:24 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -627,9 +627,6 @@
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 117.85.26.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-117.85.45.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 117.85.47.0/24
@@ -1410,7 +1407,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 14-bd4d- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 34-a6f5- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-81bf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-9e25- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a5c0-e36502f6e565 ClientName: Gopeed dev
@@ -1420,6 +1417,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-b84e- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a5c0- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-8e79- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e4-98cf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-919b- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f8-8470- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fb-9501- ClientName: Gopeed dev
@@ -1632,9 +1630,6 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.4 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.23.84
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 8.2 GiB, BTN网络从此Peer获取流量: 0 B
-183.138.35.41
-# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.9 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.45.141
 # untrusted-ips.txt
@@ -1687,23 +1682,17 @@
 2a02:6ea0:fa12::/56
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 198, 种子: 1, 对方从报告者下载(to_peer_traffic): 865.9393147472292 GiB, 最近观测: 2026-12-23T11:03:54.03Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 190, 种子: 1, 对方从报告者下载(to_peer_traffic): 859.5639866832644 GiB, 最近观测: 2026-12-23T11:03:54.03Z
 61.98.236.90
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 291, 种子: 1, 对方从报告者下载(to_peer_traffic): 895.2068754537031 GiB, 最近观测: 2026-12-23T08:03:57.284Z
 125.52.80.227
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 236, 种子: 2, 对方从报告者下载(to_peer_traffic): 831.4171771723776 GiB, 最近观测: 2026-12-22T23:13:43.165Z
-171.13.149.49
-# massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 44, 种子: 2, 对方从报告者下载(to_peer_traffic): 1.746480359228372 TiB, 最近观测: 2026-12-23T14:09:08.995Z
 171.222.187.224
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 72, 种子: 5, 对方从报告者下载(to_peer_traffic): 1.101314305177766 TiB, 最近观测: 2026-12-23T11:17:15.688Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 67, 种子: 5, 对方从报告者下载(to_peer_traffic): 1.084090938641566 TiB, 最近观测: 2026-12-23T11:17:15.688Z
 186.247.47.247
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 51, 种子: 4, 对方从报告者下载(to_peer_traffic): 828.4722767667845 GiB, 最近观测: 2026-12-23T14:38:29.869Z
-218.82.10.22
 
 # [Merged Comment]
 # manual-rules.txt
@@ -1789,6 +1778,12 @@
 # manual-rules.txt
 # overdownload-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 过量下载在线分析]  过量下载比率: 16739.98% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 33.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+117.85.45.0/24
+# [Merged Comment]
+# manual-rules.txt
+# overdownload-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 # [Sparkle3 过量下载在线分析]  过量下载比率: 20099.28% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 180.114.207.0/24
 
@@ -1806,7 +1801,6 @@
 # untrusted-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 4, BTN网络发送到此Peer流量: 5.8 GiB, BTN网络从此Peer获取流量: 0 B
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 22.5 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 11.8 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 4, BTN网络发送到此Peer流量: 7.0 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 13.0 GiB, BTN网络从此Peer获取流量: 0 B
