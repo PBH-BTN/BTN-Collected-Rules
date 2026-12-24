@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-24 02:31:26 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-24 03:31:21 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -77,79 +77,6 @@
 183.134.92.0/24
 # 恶意流量 IDC 地址黑名单 IPv4
 220.180.184.0/24
-
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 107, 标记人数: 47, BTN 网络发送到此 Peer 的总流量: 808.0 MiB, BTN 网络从此 Peer 接收的总流量: 160.0 KiB
-31.13.191.92
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 85, 标记人数: 44, BTN 网络发送到此 Peer 的总流量: 205.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-37.211.71.255
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 92, BTN 网络发送到此 Peer 的总流量: 277.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-49.76.132.102
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 42, BTN 网络发送到此 Peer 的总流量: 8.5 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-111.194.123.102
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 86, BTN 网络发送到此 Peer 的总流量: 133.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-114.223.61.4
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 90, 标记人数: 91, BTN 网络发送到此 Peer 的总流量: 386.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-114.225.153.206
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 125, 标记人数: 127, BTN 网络发送到此 Peer 的总流量: 3.5 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-116.233.31.82
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 98, 标记人数: 104, BTN 网络发送到此 Peer 的总流量: 230.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-121.235.72.180
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 90, 标记人数: 96, BTN 网络发送到此 Peer 的总流量: 256.7 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-121.235.159.29
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 86, 标记人数: 90, BTN 网络发送到此 Peer 的总流量: 313.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-121.235.189.6
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 93, 标记人数: 96, BTN 网络发送到此 Peer 的总流量: 203.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-121.238.30.82
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 106, 标记人数: 19, BTN 网络发送到此 Peer 的总流量: 13.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-123.240.68.68
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 94, 标记人数: 11, BTN 网络发送到此 Peer 的总流量: 4.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-163.125.4.77
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 98, 标记人数: 28, BTN 网络发送到此 Peer 的总流量: 22.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-178.153.201.134
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 89, 标记人数: 90, BTN 网络发送到此 Peer 的总流量: 338.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-180.112.58.16
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 430.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-180.112.153.17
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 360.6 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-180.112.173.232
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 352.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-180.113.64.78
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 88, 标记人数: 95, BTN 网络发送到此 Peer 的总流量: 240.7 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-180.114.127.252
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 84, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 236.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-218.90.93.144
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 85, 标记人数: 88, BTN 网络发送到此 Peer 的总流量: 292.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-221.227.104.211
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 87, BTN 网络发送到此 Peer 的总流量: 298.1 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-221.228.151.177
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 169, 标记人数: 17, BTN 网络发送到此 Peer 的总流量: 8.0 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-2408:8256:351c:8600::/56
-# concurrent-downloads-ips.txt
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 89, 标记人数: 30, BTN 网络发送到此 Peer 的总流量: 3.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-2409:8a3c:cdd:4900::/56
 
 # manual-rules.txt
 # [Sparkle3 IP标签] Anthropic's Crawlers
@@ -243,6 +170,9 @@
 49.76.14.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+49.76.16.0/22
+# manual-rules.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.76.28.0/23
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
@@ -333,9 +263,6 @@
 58.214.156.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-58.214.158.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 58.214.184.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
@@ -366,10 +293,10 @@
 58.219.18.0/23
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-58.219.53.0/24
+58.219.75.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-58.219.75.0/24
+58.219.77.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 58.219.82.0/23
@@ -477,9 +404,6 @@
 114.223.187.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-114.223.190.0/23
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 114.223.212.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
@@ -528,13 +452,7 @@
 114.224.55.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-114.224.77.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 114.224.79.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-114.224.80.0/23
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 114.224.82.0/24
@@ -849,9 +767,6 @@
 121.235.191.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-121.235.198.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 121.235.202.0/23
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
@@ -877,9 +792,6 @@
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 121.238.18.0/24
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-121.238.20.0/22
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 121.238.29.0/24
@@ -970,9 +882,6 @@
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 180.112.182.0/23
-# manual-rules.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-180.112.184.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 180.112.191.0/24
@@ -1296,10 +1205,16 @@
 221.228.165.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+221.228.176.0/24
+# manual-rules.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 221.228.185.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 221.229.77.0/24
+# manual-rules.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+222.191.148.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 222.191.156.0/24
@@ -1359,7 +1274,6 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f3-ae09- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-81bf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-9e25- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e0-b8b9- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b636- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e7-add3- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-984f- ClientName: Gopeed dev
@@ -1376,33 +1290,109 @@
 49.66.80.0/24
 
 # gopeed-dev.txt
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 63-979b- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: d5-bb99- ClientName: Gopeed dev
 49.66.81.138
+
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 85, 标记人数: 93, BTN 网络发送到此 Peer 的总流量: 374.3 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+49.66.161.27
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 223.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+49.76.79.233
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 235.7 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.223.255.91
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 102, 标记人数: 103, BTN 网络发送到此 Peer 的总流量: 245.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.224.184.79
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 277.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.225.220.225
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 88, 标记人数: 90, BTN 网络发送到此 Peer 的总流量: 347.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.225.221.210
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 448.3 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+117.84.132.206
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 89, 标记人数: 91, BTN 网络发送到此 Peer 的总流量: 351.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+117.85.166.181
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 103, 标记人数: 110, BTN 网络发送到此 Peer 的总流量: 986.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+121.235.190.79
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 88, BTN 网络发送到此 Peer 的总流量: 468.3 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+121.238.16.133
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 101, 标记人数: 108, BTN 网络发送到此 Peer 的总流量: 508.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+180.114.166.6
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 95, 标记人数: 21, BTN 网络发送到此 Peer 的总流量: 2.9 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+182.149.253.189
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 174, 标记人数: 18, BTN 网络发送到此 Peer 的总流量: 3.3 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+216.163.184.87
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 88, BTN 网络发送到此 Peer 的总流量: 391.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+218.90.95.179
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 100, 标记人数: 100, BTN 网络发送到此 Peer 的总流量: 342.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+221.228.151.177
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 86, BTN 网络发送到此 Peer 的总流量: 163.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+222.191.168.213
+# concurrent-downloads-ips.txt
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 37, BTN 网络发送到此 Peer 的总流量: 2.0 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
+2403:d400:1000::/56
 
 # [Merged Comment]
 # manual-rules.txt
 # concurrent-downloads-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 370.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-49.76.16.0/22
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 83, 标记人数: 87, BTN 网络发送到此 Peer 的总流量: 192.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+58.214.158.0/24
 # [Merged Comment]
 # manual-rules.txt
 # concurrent-downloads-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 218.1 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-58.219.77.0/24
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 95, 标记人数: 99, BTN 网络发送到此 Peer 的总流量: 296.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+58.219.53.0/24
 # [Merged Comment]
 # manual-rules.txt
 # concurrent-downloads-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 85, 标记人数: 87, BTN 网络发送到此 Peer 的总流量: 256.3 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-221.228.176.0/24
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 203.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.223.190.0/23
 # [Merged Comment]
 # manual-rules.txt
 # concurrent-downloads-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 86, BTN 网络发送到此 Peer 的总流量: 682.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
-222.191.148.0/24
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 88, BTN 网络发送到此 Peer 的总流量: 264.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.224.77.0/24
+# [Merged Comment]
+# manual-rules.txt
+# concurrent-downloads-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 88, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 346.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+114.224.80.0/23
+# [Merged Comment]
+# manual-rules.txt
+# concurrent-downloads-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 83, BTN 网络发送到此 Peer 的总流量: 144.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+121.235.198.0/24
+# [Merged Comment]
+# manual-rules.txt
+# concurrent-downloads-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 85, BTN 网络发送到此 Peer 的总流量: 192.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+121.238.20.0/22
+# [Merged Comment]
+# manual-rules.txt
+# concurrent-downloads-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 96, 标记人数: 100, BTN 网络发送到此 Peer 的总流量: 246.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+180.112.184.0/24
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
@@ -1427,6 +1417,9 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 3.3 GiB, BTN网络从此Peer获取流量: 0 B
 112.39.92.89
+# untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.8 GiB, BTN网络从此Peer获取流量: 0 B
+115.223.201.129
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.4 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.99.240
@@ -1671,9 +1664,6 @@
 # qb467 刷流
 123.156.68.0/23
 
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 211, 种子: 1, 对方从报告者下载(to_peer_traffic): 821.8297406863422 GiB, 最近观测: 2026-12-23T08:03:57.284Z
-125.52.80.227
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 44, 种子: 2, 对方从报告者下载(to_peer_traffic): 1.746480359228372 TiB, 最近观测: 2026-12-23T14:09:08.995Z
 171.222.187.224
