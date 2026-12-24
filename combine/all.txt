@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-24 03:31:21 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-24 04:31:24 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -1261,9 +1261,7 @@
 # [Merged Comment]
 # multi-dial.txt
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
 # qBittorrent/4.6.7 刷流 福建泉州
-# [Sparkle3 过量下载在线分析]  过量下载比率: 32624.56% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 70.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 36.250.249.0/24
 
 # [Merged Comment]
@@ -1277,7 +1275,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b636- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e7-add3- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-984f- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-b84e- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-8797- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-91a6- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-bc1c- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-8e79- ClientName: Gopeed dev
@@ -1290,7 +1288,7 @@
 49.66.80.0/24
 
 # gopeed-dev.txt
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: d5-bb99- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: c5-af02- ClientName: Gopeed dev
 49.66.81.138
 
 # concurrent-downloads-ips.txt
