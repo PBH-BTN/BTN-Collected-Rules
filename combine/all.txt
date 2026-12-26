@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-26 15:31:25 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-26 16:31:23 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -749,6 +749,9 @@
 117.85.26.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+117.85.45.0/24
+# manual-rules.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 117.85.47.0/24
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
@@ -1398,7 +1401,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 78-8b68- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 53-82c9- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-9566- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-bc4c- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a340- ClientName: Gopeed dev
@@ -1408,7 +1411,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-8662- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f4-9c70- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-bc1c- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-8c14- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-add0- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f4-96fe- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-8276-0c8451ebda0c ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-b3b9- ClientName: Gopeed dev
@@ -1796,25 +1799,6 @@
 
 # [Merged Comment]
 # manual-rules.txt
-# overdownload-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 过量下载在线分析]  过量下载比率: 16739.86% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 33.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-117.85.45.0/24
-# [Merged Comment]
-# manual-rules.txt
-# overdownload-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 过量下载在线分析]  过量下载比率: 4190.04% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 45.7 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-218.93.63.0/24
-# [Merged Comment]
-# manual-rules.txt
-# overdownload-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 过量下载在线分析]  过量下载比率: 3957.26% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 46.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-219.83.189.0/24
-
-# [Merged Comment]
-# manual-rules.txt
 # multi-dial.txt
 # 恶意流量 IDC 地址黑名单 IPv4
 # qbt-badpeers-detector.txt
@@ -1905,4 +1889,17 @@
 # [qBittorrent BadPeers Detector]
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
+
+# [Merged Comment]
+# manual-rules.txt
+# overdownload-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 过量下载在线分析]  过量下载比率: 4190.04% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 45.7 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+218.93.63.0/24
+# [Merged Comment]
+# manual-rules.txt
+# overdownload-ips.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 过量下载在线分析]  过量下载比率: 3957.13% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 46.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+219.83.189.0/24
 
