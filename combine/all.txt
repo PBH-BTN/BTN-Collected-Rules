@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-27 07:31:25 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-27 08:31:25 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # multi-dial.txt
@@ -1305,13 +1305,6 @@
 # manual-rules.txt
 # 恶意流量 IDC 地址黑名单 IPv4
 # qbt-badpeers-detector.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [qBittorrent BadPeers Detector]
-61.177.172.0/23
-# [Merged Comment]
-# manual-rules.txt
-# 恶意流量 IDC 地址黑名单 IPv4
-# qbt-badpeers-detector.txt
 # [Sparkle3 手动规则] qBittorrent467刷流
 # [qBittorrent BadPeers Detector]
 101.69.214.0/24
@@ -1442,7 +1435,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 85-a11b- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 78-8476- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-9566- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-bc4c- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a340- ClientName: Gopeed dev
@@ -1550,6 +1543,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.4 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.99.240
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.7 GiB, BTN网络从此Peer获取流量: 0 B
+125.110.100.129
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.2 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.222.67
 # untrusted-ips.txt
@@ -1564,9 +1560,6 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.3 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.7.135
-# untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.1 GiB, BTN网络从此Peer获取流量: 0 B
-183.138.7.209
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.9.107
@@ -1633,6 +1626,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 12, 不信任票数: 11, 合并记录数量: 1, BTN网络发送到此Peer流量: 7.0 GiB, BTN网络从此Peer获取流量: 39.7 MiB
 2408:8256:c081:8d00::/56
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 5.6 GiB, BTN网络从此Peer获取流量: 0 B
+2408:8256:c081:b000::/55
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.3 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:c082:b00::/56
 # untrusted-ips.txt
@@ -1648,15 +1644,11 @@
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
 # qbt-badpeers-detector.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 2704.52% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 19.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [qBittorrent BadPeers Detector]
 58.216.29.0/24
-# [Merged Comment]
-# Datacenter qBittorrent/4.6.7
-# 恶意流量 IDC 地址黑名单 IPv4
-# qbt-badpeers-detector.txt
-# [qBittorrent BadPeers Detector]
-183.131.116.0/24
 
 # [Merged Comment]
 # manual-rules.txt
@@ -1743,6 +1735,16 @@
 # [qBittorrent BadPeers Detector]
 # 224 个吸血唯一地址
 61.160.192.0/18
+
+# [Merged Comment]
+# manual-rules.txt
+# 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
+# qbt-badpeers-detector.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 过量下载在线分析]  过量下载比率: 2348.49% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 17.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [qBittorrent BadPeers Detector]
+61.177.172.0/23
 
 # [Merged Comment]
 # manual-rules.txt
@@ -1836,6 +1838,13 @@
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
 190.104.126.0/24
 
+# [Merged Comment]
+# Datacenter qBittorrent/4.6.7
+# 恶意流量 IDC 地址黑名单 IPv4
+# qbt-badpeers-detector.txt
+# [qBittorrent BadPeers Detector]
+183.131.116.0/24
+
 # qbt-badpeers-detector.txt
 # [qBittorrent BadPeers Detector]
 183.131.211.200
@@ -1846,15 +1855,14 @@
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
+# overdownload-ips.txt
 # qbt-badpeers-detector.txt
 # AS58461.txt
+# [Sparkle3 过量下载在线分析]  过量下载比率: 2733.24% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 20.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [qBittorrent BadPeers Detector]
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
 
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 80, 种子: 1, 对方从报告者下载(to_peer_traffic): 844.7854030607269 GiB, 最近观测: 2026-12-27T06:57:20.226Z
-223.240.162.219
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 411, 种子: 2, 对方从报告者下载(to_peer_traffic): 889.9592839162797 GiB, 最近观测: 2026-12-27T03:05:53.176Z
 2a09:bac5:58c7:2600::/56
