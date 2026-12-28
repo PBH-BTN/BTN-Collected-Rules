@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 04:31:27 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 05:31:27 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -1452,7 +1452,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b930- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: cc-8360- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f1-9cd5- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f1-83e3- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b282- ClientName: Gopeed dev
@@ -1471,10 +1471,6 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: dc-9579-65057da24345 ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-89f2- ClientName: Gopeed dev
 49.66.80.0/24
-
-# gopeed-dev.txt
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 04-9a33- ClientName: Gopeed dev
-49.66.81.130
 
 # [Merged Comment]
 # manual-rules.txt
@@ -1776,10 +1772,10 @@
 221.229.52.0/24
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 16, 连接记录: 500, 种子: 19, 对方从报告者下载(to_peer_traffic): 856.4914935920388 GiB, 最近观测: 2026-12-27T17:34:24.839Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 16, 连接记录: 469, 种子: 19, 对方从报告者下载(to_peer_traffic): 856.1212335508317 GiB, 最近观测: 2026-12-27T17:34:24.839Z
 114.101.176.84
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 134, 种子: 1, 对方从报告者下载(to_peer_traffic): 1009.356288775802 GiB, 最近观测: 2026-12-28T03:52:57.132Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 139, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.03568818034546 TiB, 最近观测: 2026-12-28T04:03:10.939Z
 240e:3a5:b203:c00::/56
 
 # [Merged Comment]
