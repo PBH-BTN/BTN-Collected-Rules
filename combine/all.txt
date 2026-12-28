@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 15:31:27 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 16:31:27 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -1539,6 +1539,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.8 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.26.37
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
+183.138.27.102
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.5 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.35.29
 # untrusted-ips.txt
@@ -1547,6 +1550,9 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.1 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.46.54
+# untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.1 GiB, BTN网络从此Peer获取流量: 0 B
+183.138.46.237
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.1 GiB, BTN网络从此Peer获取流量: 0 B
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.6 GiB, BTN网络从此Peer获取流量: 0 B
@@ -1605,12 +1611,12 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b930- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-a4db- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f8-b1c5- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b282- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ec-8b00- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-abcc- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e5-8d65- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b0bd- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-9cc6- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-8bdf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fa-8159- ClientName: Gopeed dev
@@ -1621,7 +1627,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: eb-99d6- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e4-9f0b- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-adba- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: dc-9579-65057da24345 ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: d9-aa28- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-89f2- ClientName: Gopeed dev
 49.66.80.0/24
 
@@ -1629,7 +1635,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b95d- ClientName: Gopeed dev
 49.66.81.130
 # gopeed-dev.txt
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 9a-a3e3- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 95-a999- ClientName: Gopeed dev
 49.66.81.136
 
 # [Merged Comment]
@@ -1909,7 +1915,6 @@
 # overdownload-ips.txt
 # 恶意 Aria2 IP 地址
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3 过量下载在线分析]  过量下载比率: 584.45% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 161.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [Sparkle3 过量下载在线分析]  过量下载比率: 1292.55% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 20.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # 12851 个吸血唯一地址 - 江苏省 IDC 机房段
 240e:978::/30
@@ -1946,7 +1951,7 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 658, 种子: 1, 对方从报告者下载(to_peer_traffic): 968.3652010066433 GiB, 最近观测: 2026-12-28T09:05:57.106Z
 120.229.84.14
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 138, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.033818371462985 TiB, 最近观测: 2026-12-28T04:03:10.939Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 131, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.019756370003051 TiB, 最近观测: 2026-12-28T04:03:10.939Z
 240e:3a5:b203:c00::/56
 
 # [Merged Comment]
