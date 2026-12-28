@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 12:31:27 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-28 13:31:25 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -1415,6 +1415,12 @@
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 223.109.90.0/24
 # manual-rules.txt
+# [Sparkle3 手动规则] PCDN Filler (IP)
+2408:8256:dc61::/56
+# manual-rules.txt
+# [Sparkle3 手动规则] PCDN Filler (IP)
+2408:8256:dc61:200::/56
+# manual-rules.txt
 # [Sparkle3 IP标签] Anthropic's Crawlers
 2607:6bc0::/48
 # manual-rules.txt
@@ -1620,7 +1626,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b282- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a340- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f9-abcc- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ea-8339- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e5-8d65- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-9cc6- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-8bdf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fa-8159- ClientName: Gopeed dev
