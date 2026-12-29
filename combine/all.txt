@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 03:31:29 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 04:31:33 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -175,6 +175,9 @@
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 36.152.24.0/24
+# manual-rules.txt
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+49.66.82.0/23
 # manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.66.152.0/24
@@ -1349,6 +1352,9 @@
 # [Sparkle3 手动规则] aria2 刷流
 2408:8666:b316::/48
 # manual-rules.txt
+# [Sparkle3 手动规则] libtorrent020
+240e:f7:c000:300::/56
+# manual-rules.txt
 # [Sparkle3 IP标签] Anthropic's Crawlers
 2607:6bc0::/48
 # manual-rules.txt
@@ -1477,9 +1483,6 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.22.0
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
-183.138.23.26
-# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.4 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.23.84
 # untrusted-ips.txt
@@ -1573,12 +1576,9 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 54-a073- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-a399- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b95d- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-a4db- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f8-b1c5- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f2-8391- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fb-940e- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b282- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ec-8b00- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b0bd- ClientName: Gopeed dev
@@ -1590,12 +1590,19 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-be30- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f1-83e3- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-8276-0c8451ebda0c ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: eb-99d6- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e8-8cae- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e4-9f0b- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-adba- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a85a- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-89f2- ClientName: Gopeed dev
-49.66.80.0/22
+49.66.80.0/24
+
+# gopeed-dev.txt
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b95d- ClientName: Gopeed dev
+49.66.81.130
+# gopeed-dev.txt
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-8540- ClientName: Gopeed dev
+49.66.81.136
 
 # [Merged Comment]
 # manual-rules.txt
@@ -1763,13 +1770,10 @@
 61.177.172.0/23
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 23, 连接记录: 274, 种子: 31, 对方从报告者下载(to_peer_traffic): 1000.533183773049 GiB, 最近观测: 2026-12-29T00:20:08.55Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 24, 连接记录: 267, 种子: 31, 对方从报告者下载(to_peer_traffic): 988.5728772291914 GiB, 最近观测: 2026-12-29T03:03:27.983Z
 91.98.76.190
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 31, 连接记录: 2036, 种子: 80, 对方从报告者下载(to_peer_traffic): 928.9493054468185 GiB, 最近观测: 2026-12-29T00:07:16.806Z
-217.182.133.36
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 100, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.229506277343717 TiB, 最近观测: 2026-12-29T00:08:18.081Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 88, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.199902972329255 TiB, 最近观测: 2026-12-29T00:08:18.081Z
 240e:35c:bf00:3a00::/56
 
 # [Merged Comment]
@@ -1913,11 +1917,4 @@
 # [qBittorrent BadPeers Detector]
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
 183.136.216.0/23
-
-# [Merged Comment]
-# manual-rules.txt
-# untrusted-ips.txt
-# [Sparkle3 手动规则] libtorrent020
-# [Sparkle3 不受信任投票] 封禁计数: 11, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 26.6 GiB, BTN网络从此Peer获取流量: 0 B
-240e:f7:c000:300::/56
 
