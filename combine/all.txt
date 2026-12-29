@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 00:31:27 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 01:31:42 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -1542,6 +1542,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.2 GiB, BTN网络从此Peer获取流量: 98.6 MiB
 216.163.184.107
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 3.0 GiB, BTN网络从此Peer获取流量: 0 B
+2408:8256:3514:b600::/56
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 3.1 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:351b:4700::/56
 # untrusted-ips.txt
@@ -1554,7 +1557,7 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 2.7 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:c081:1b00::/56
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 13, 不信任票数: 11, 合并记录数量: 1, BTN网络发送到此Peer流量: 7.7 GiB, BTN网络从此Peer获取流量: 39.7 MiB
+# [Sparkle3 不受信任投票] 封禁计数: 14, 不信任票数: 12, 合并记录数量: 1, BTN网络发送到此Peer流量: 8.2 GiB, BTN网络从此Peer获取流量: 39.7 MiB
 2408:8256:c081:8d00::/56
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 5.6 GiB, BTN网络从此Peer获取流量: 0 B
@@ -1570,14 +1573,14 @@
 2a02:6ea0:fa12::/56
 
 # [Merged Comment]
-# manual-rules.txt
 # gopeed-dev.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 8d-855f- ClientName: Gopeed dev
+# manual-rules.txt
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 54-a073- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-a399- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b95d- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-a4db- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f8-b1c5- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f2-8391- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b282- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ec-8b00- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b0bd- ClientName: Gopeed dev
@@ -1594,73 +1597,74 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-adba- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a85a- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ef-89f2- ClientName: Gopeed dev
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.66.80.0/22
 
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 88, 标记人数: 95, BTN 网络发送到此 Peer 的总流量: 315.4 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.76.16.0/22
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 87, 标记人数: 90, BTN 网络发送到此 Peer 的总流量: 269.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.76.78.0/24
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 83, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 323.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 49.76.204.0/23
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 82, BTN 网络发送到此 Peer 的总流量: 341.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 114.223.42.0/23
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 80, 标记人数: 90, BTN 网络发送到此 Peer 的总流量: 351.8 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 114.225.11.0/24
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 87, BTN 网络发送到此 Peer 的总流量: 216.5 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 117.84.181.0/24
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 81, 标记人数: 89, BTN 网络发送到此 Peer 的总流量: 322.3 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 180.112.18.0/23
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 96, 标记人数: 105, BTN 网络发送到此 Peer 的总流量: 247.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 180.113.164.0/23
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 85, 标记人数: 88, BTN 网络发送到此 Peer 的总流量: 158.2 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 180.114.119.0/24
 # [Merged Comment]
-# manual-rules.txt
 # concurrent-downloads-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 82, 标记人数: 86, BTN 网络发送到此 Peer 的总流量: 313.1 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 221.227.106.0/24
 
 # [Merged Comment]
+# overdownload-ips.txt
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
 # qbt-badpeers-detector.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 2704.52% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 19.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [qBittorrent BadPeers Detector]
@@ -1719,67 +1723,61 @@
 183.134.92.0/24
 
 # [Merged Comment]
-# manual-rules.txt
 # overdownload-ips.txt
 # 恶意 Aria2 IP 地址
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 931.70% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 211.2 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [Sparkle3 过量下载在线分析]  过量下载比率: 427.05% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 96.8 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # 222 个吸血唯一地址
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 61.147.208.0/20
 # [Merged Comment]
-# manual-rules.txt
 # overdownload-ips.txt
 # 恶意 Aria2 IP 地址
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 1292.55% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 20.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # 12851 个吸血唯一地址 - 江苏省 IDC 机房段
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 240e:978::/30
 
 # [Merged Comment]
-# manual-rules.txt
-# Datacenter qBittorrent/4.6.7
-# 恶意流量 IDC 地址黑名单 IPv4
-# multi-dial.txt
 # overdownload-ips.txt
-# qbt-badpeers-detector.txt
 # 恶意 Aria2 IP 地址
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
+# multi-dial.txt
+# Datacenter qBittorrent/4.6.7
+# manual-rules.txt
+# 恶意流量 IDC 地址黑名单 IPv4
+# qbt-badpeers-detector.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 501.27% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 113.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-# [qBittorrent BadPeers Detector]
 # 224 个吸血唯一地址
+# 复查于 26/8/12 qBittorrent/4.6.7 刷流 (290 条进度回退) [!临近 cevskxsnm-10-idc.txt IP段!]
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [qBittorrent BadPeers Detector]
 61.160.192.0/18
 
 # [Merged Comment]
+# overdownload-ips.txt
 # manual-rules.txt
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
 # qbt-badpeers-detector.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 # [Sparkle3 过量下载在线分析]  过量下载比率: 2348.49% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 17.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 # [qBittorrent BadPeers Detector]
 61.177.172.0/23
 
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 23, 连接记录: 278, 种子: 31, 对方从报告者下载(to_peer_traffic): 1000.576874529012 GiB, 最近观测: 2026-12-28T23:21:10.009Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 23, 连接记录: 274, 种子: 31, 对方从报告者下载(to_peer_traffic): 1000.533183773049 GiB, 最近观测: 2026-12-29T00:20:08.55Z
 91.98.76.190
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 333, 种子: 3, 对方从报告者下载(to_peer_traffic): 867.5834403345361 GiB, 最近观测: 2026-12-28T08:27:07.808Z
-112.51.58.43
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 2, 连接记录: 413, 种子: 1, 对方从报告者下载(to_peer_traffic): 844.818115234375 GiB, 最近观测: 2026-12-28T09:05:57.106Z
-120.229.84.14
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 31, 连接记录: 2039, 种子: 82, 对方从报告者下载(to_peer_traffic): 925.5176565442234 GiB, 最近观测: 2026-12-28T23:52:44.511Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 31, 连接记录: 2036, 种子: 80, 对方从报告者下载(to_peer_traffic): 928.9493054468185 GiB, 最近观测: 2026-12-29T00:07:16.806Z
 217.182.133.36
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 99, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.189417460797812 TiB, 最近观测: 2026-12-28T23:38:19.848Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 100, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.229506277343717 TiB, 最近观测: 2026-12-29T00:08:18.081Z
 240e:35c:bf00:3a00::/56
 
 # [Merged Comment]
-# manual-rules.txt
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
+# manual-rules.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 112.87.174.0/24
 
@@ -1793,100 +1791,106 @@
 221.229.52.0/24
 
 # [Merged Comment]
-# manual-rules.txt
 # overdownload-ips.txt
-# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# manual-rules.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 1727.95% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 18.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 117.85.174.0/23
 
 # [Merged Comment]
-# manual-rules.txt
 # multi-dial.txt
+# manual-rules.txt
 # 恶意流量 IDC 地址黑名单 IPv4
 # qbt-badpeers-detector.txt
-# [Sparkle3 手动规则] qBittorrent467刷流
 # qb467 刷流
+# [Sparkle3 手动规则] qBittorrent467刷流
 # [qBittorrent BadPeers Detector]
 123.156.68.0/23
 
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 170.150.28.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 170.150.30.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 176.58.192.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 176.58.195.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.14.139.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.14.141.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.14.143.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.112.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.114.0/23
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.116.0/24
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.120.0/23
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.124.0/23
 # [Merged Comment]
-# manual-rules.txt
 # botnet.txt
-# [Sparkle3 IP标签] Proxynvader Botnet
+# manual-rules.txt
 # [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
 190.104.126.0/24
+# [Merged Comment]
+# botnet.txt
+# manual-rules.txt
+# [Sparkle3 IP标签] Botnet-Proxynvader Botnet
+# [Sparkle3 IP标签] Proxynvader Botnet
+192.42.116.0/24
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
@@ -1903,20 +1907,20 @@
 183.131.211.220
 
 # [Merged Comment]
+# overdownload-ips.txt
+# AS58461.txt
 # Datacenter qBittorrent/4.6.7
 # 恶意流量 IDC 地址黑名单 IPv4
-# overdownload-ips.txt
 # qbt-badpeers-detector.txt
-# AS58461.txt
 # [Sparkle3 过量下载在线分析]  过量下载比率: 2733.24% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 20.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
-# [qBittorrent BadPeers Detector]
 # 复查于 26/8/12 MoveInternet Network Technology Co.,Ltd.; Some client seems hosting qBittorrent stuff in their servers
+# [qBittorrent BadPeers Detector]
 183.136.216.0/23
 
 # [Merged Comment]
-# manual-rules.txt
 # untrusted-ips.txt
-# [Sparkle3 手动规则] libtorrent020
+# manual-rules.txt
 # [Sparkle3 不受信任投票] 封禁计数: 15, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 28.7 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 手动规则] libtorrent020
 240e:f7:c000:300::/56
 
