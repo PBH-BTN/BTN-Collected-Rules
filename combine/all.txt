@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 10:31:24 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 11:31:24 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -98,7 +98,7 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 321, 种子: 3, 对方从报告者下载(to_peer_traffic): 877.2012921459973 GiB, 最近观测: 2026-12-29T08:11:06.541Z
 221.223.162.84
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 70, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.078018897900619 TiB, 最近观测: 2026-12-29T00:08:18.081Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 67, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.045114243997887 TiB, 最近观测: 2026-12-29T00:08:18.081Z
 240e:35c:bf00:3a00::/56
 
 # multi-dial.txt
@@ -1463,6 +1463,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.7 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.100.129
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.2 GiB, BTN网络从此Peer获取流量: 0 B
+125.110.106.97
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.2 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.222.67
 # untrusted-ips.txt
@@ -1576,7 +1579,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b95d- ClientName: Gopeed dev
 49.66.81.130
 # gopeed-dev.txt
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 6c-9ba8- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 9d-aa08- ClientName: Gopeed dev
 49.66.81.136
 
 # [Merged Comment]
