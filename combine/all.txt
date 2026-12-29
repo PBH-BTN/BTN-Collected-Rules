@@ -1,5 +1,12 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 06:31:25 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-29 07:31:24 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
+
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 7, 种子: 1, 对方从报告者下载(to_peer_traffic): 870.1700820922852 GiB, 最近观测: 2026-12-29T06:13:51.89Z
+14.100.57.192
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 77, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.135038907075795 TiB, 最近观测: 2026-12-29T00:08:18.081Z
+240e:35c:bf00:3a00::/56
 
 # concurrent-downloads-ips.txt
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 107, 标记人数: 7, BTN 网络发送到此 Peer 的总流量: 92.0 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
@@ -1518,9 +1525,6 @@
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.1 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.46.237
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 8.2 GiB, BTN网络从此Peer获取流量: 0 B
-183.138.51.67
-# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.6 GiB, BTN网络从此Peer获取流量: 0 B
 183.138.51.68
 # untrusted-ips.txt
@@ -1589,7 +1593,7 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-8bdf- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fa-8159- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a1ad- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-b558- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fa-b870- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-be30- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f1-83e3- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fd-8276-0c8451ebda0c ClientName: Gopeed dev
@@ -1783,13 +1787,6 @@
 # [Sparkle3 过量下载在线分析]  过量下载比率: 2348.49% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 17.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [qBittorrent BadPeers Detector]
 61.177.172.0/23
-
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 22, 连接记录: 232, 种子: 30, 对方从报告者下载(to_peer_traffic): 821.9358950061724 GiB, 最近观测: 2026-12-29T03:03:27.983Z
-91.98.76.190
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 83, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.175743825668179 TiB, 最近观测: 2026-12-29T00:08:18.081Z
-240e:35c:bf00:3a00::/56
 
 # [Merged Comment]
 # manual-rules.txt
