@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-30 19:31:27 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-30 20:31:25 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # untrusted-ips.txt
@@ -1558,12 +1558,6 @@
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 223.109.90.0/24
 # manual-rules.txt
-# [Sparkle3 手动规则] PCDN Filler (IP)
-2408:8256:dc61::/56
-# manual-rules.txt
-# [Sparkle3 手动规则] PCDN Filler (IP)
-2408:8256:dc61:200::/56
-# manual-rules.txt
 # [Sparkle3 手动规则] aria2 刷流
 2408:8666:b316::/48
 # manual-rules.txt
@@ -1618,7 +1612,7 @@
 # gopeed-dev.txt
 # concurrent-downloads-ips.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: a1-b84d- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 47-b43e- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a207- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f5-884d- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-88b9- ClientName: Gopeed dev
@@ -1889,6 +1883,12 @@
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
 # [Sparkle3 过量下载在线分析]  过量下载比率: 1727.95% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 18.6 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 117.85.174.0/23
+# [Merged Comment]
+# manual-rules.txt
+# overdownload-ips.txt
+# [Sparkle3 手动规则] PCDN Filler (IP)
+# [Sparkle3 过量下载在线分析]  过量下载比率: 11209.20% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 39.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+2408:8256:dc61::/52
 
 # [Merged Comment]
 # Datacenter qBittorrent/4.6.7
