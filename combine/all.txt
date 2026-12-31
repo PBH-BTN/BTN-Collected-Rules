@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-31 19:31:18 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-31 20:31:19 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # untrusted-ips.txt
@@ -1650,7 +1650,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 07-b2a3- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 4e-b442- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-81ed- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a207- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-8c60- ClientName: Gopeed dev
@@ -1682,8 +1682,9 @@
 # [Merged Comment]
 # overdownload-ips.txt
 # manual-rules.txt
-# [Sparkle3 过量下载在线分析]  过量下载比率: 11211.17% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 39.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [Sparkle3 过量下载在线分析]  过量下载比率: 29102.10% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 101.1 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [Sparkle3 手动规则] PCDN Filler (IP)
+# [Sparkle3 过量下载在线分析]  过量下载比率: 11211.17% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 39.5 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 2408:8256:dc61::/52
 
 # [Merged Comment]
@@ -2061,11 +2062,12 @@
 # [Sparkle3 过量下载在线分析]  过量下载比率: 1756.26% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 15.0 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 401, 标记人数: 70, BTN 网络发送到此 Peer 的总流量: 44.3 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
+# [Sparkle3 过量下载在线分析]  过量下载比率: 8159.03% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 35.3 GiB, BTN 网络从此 Peer 接收的流量: 0 B
+# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 386, 标记人数: 74, BTN 网络发送到此 Peer 的总流量: 20.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # [Sparkle3 过量下载在线分析]  过量下载比率: 636.89% (100% = 完整下载一次种子大小)BTN 网络发送到此 Peer 的流量: 14.9 GiB, BTN 网络从此 Peer 接收的流量: 0 B
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 135, 标记人数: 51, BTN 网络发送到此 Peer 的总流量: 578.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # 12851 个吸血唯一地址 - 江苏省 IDC 机房段
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 456, 标记人数: 77, BTN 网络发送到此 Peer 的总流量: 7.4 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
-# [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 386, 标记人数: 74, BTN 网络发送到此 Peer 的总流量: 20.7 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 382, 标记人数: 79, BTN 网络发送到此 Peer 的总流量: 6.2 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 322, 标记人数: 74, BTN 网络发送到此 Peer 的总流量: 5.8 GiB, BTN 网络从此 Peer 接收的总流量: 0 B
 # [Sparkle3 并发下载在线分析] 过去给定时间内并发下载计数: 83, 标记人数: 52, BTN 网络发送到此 Peer 的总流量: 576.9 MiB, BTN 网络从此 Peer 接收的总流量: 0 B
