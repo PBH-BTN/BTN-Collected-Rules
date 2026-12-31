@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-31 16:31:21 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2026-12-31 17:31:22 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # untrusted-ips.txt
@@ -13,6 +13,9 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.8 GiB, BTN网络从此Peer获取流量: 0 B
 60.180.71.180
+# untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 2, BTN网络发送到此Peer流量: 5.7 GiB, BTN网络从此Peer获取流量: 0 B
+79.127.224.132/31
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 7.2 GiB, BTN网络从此Peer获取流量: 9.9 MiB
 95.173.217.24
@@ -52,9 +55,6 @@
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.4 GiB, BTN网络从此Peer获取流量: 0 B
 125.110.247.143
-# untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.4 GiB, BTN网络从此Peer获取流量: 58.9 MiB
-146.70.174.238
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 27.6 GiB, BTN网络从此Peer获取流量: 0 B
 159.195.70.170
@@ -1629,7 +1629,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 94-b8ab- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 9f-a191-fc40089ad684 ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a207- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-8c60- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b2af- ClientName: Gopeed dev
@@ -1950,13 +1950,6 @@
 # [qBittorrent BadPeers Detector]
 61.160.192.0/18
 
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 177, 种子: 14, 对方从报告者下载(to_peer_traffic): 861.4635823536664 GiB, 最近观测: 2026-12-31T11:21:24.394Z
-61.173.147.88
-# massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 563, 种子: 2, 对方从报告者下载(to_peer_traffic): 929.0388625366613 GiB, 最近观测: 2026-12-31T14:24:55.122Z
-117.88.87.175
-
 # [Merged Comment]
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 # manual-rules.txt
@@ -1971,6 +1964,10 @@
 116.147.21.0/24
 # 26/8/12 libtorrent/2.0.7.0 江苏/河北刷流
 221.229.52.0/24
+
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 563, 种子: 2, 对方从报告者下载(to_peer_traffic): 929.0388625366613 GiB, 最近观测: 2026-12-31T14:24:55.122Z
+117.88.87.175
 
 # [Merged Comment]
 # multi-dial.txt
