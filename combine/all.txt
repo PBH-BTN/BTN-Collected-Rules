@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2027-01-01 10:31:19 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2027-01-01 11:31:20 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -318,6 +318,9 @@
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.0 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:c082:4800::/56
 # untrusted-ips.txt
+# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 14.7 GiB, BTN网络从此Peer获取流量: 0 B
+2409:8a1e:b3d1:5200::/56
+# untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 8, 不信任票数: 7, 合并记录数量: 1, BTN网络发送到此Peer流量: 10.7 GiB, BTN网络从此Peer获取流量: 0 B
 240e:307:7e0b:ab00::/56
 
@@ -347,10 +350,10 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 8, 连接记录: 600, 种子: 7, 对方从报告者下载(to_peer_traffic): 1.209280098404634 TiB, 最近观测: 2026-12-31T23:17:17.635Z
 14.127.45.176
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 601, 种子: 7, 对方从报告者下载(to_peer_traffic): 965.7148276958618 GiB, 最近观测: 2026-12-31T22:06:16.379Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 572, 种子: 7, 对方从报告者下载(to_peer_traffic): 962.4860835177822 GiB, 最近观测: 2026-12-31T22:06:16.379Z
 86.104.23.96
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 645, 种子: 1, 对方从报告者下载(to_peer_traffic): 867.4338908614591 GiB, 最近观测: 2027-01-01T09:46:11.563Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 3, 连接记录: 653, 种子: 1, 对方从报告者下载(to_peer_traffic): 890.2619548263028 GiB, 最近观测: 2027-01-01T10:01:22.514Z
 120.229.84.117
 # massive-download.txt
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 155, 种子: 1, 对方从报告者下载(to_peer_traffic): 911.4925538823009 GiB, 最近观测: 2027-01-01T05:01:29.911Z
@@ -359,14 +362,17 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 15, 连接记录: 664, 种子: 58, 对方从报告者下载(to_peer_traffic): 1.786392328560396 TiB, 最近观测: 2027-01-01T08:44:50.919Z
 123.180.82.71
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 66, 种子: 4, 对方从报告者下载(to_peer_traffic): 852.5213332455605 GiB, 最近观测: 2027-01-01T09:49:09.556Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 4, 连接记录: 75, 种子: 4, 对方从报告者下载(to_peer_traffic): 852.5236210403964 GiB, 最近观测: 2027-01-01T10:03:57.936Z
 171.81.167.212
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 196, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.084462265346701 TiB, 最近观测: 2027-01-01T09:06:04.904Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 195, 种子: 1, 对方从报告者下载(to_peer_traffic): 1.084400304624068 TiB, 最近观测: 2027-01-01T09:06:04.904Z
 187.14.62.140
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 44, 连接记录: 5802, 种子: 27, 对方从报告者下载(to_peer_traffic): 972.079887315631 GiB, 最近观测: 2027-01-01T08:53:54.965Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 54, 连接记录: 5822, 种子: 30, 对方从报告者下载(to_peer_traffic): 972.1266306936741 GiB, 最近观测: 2027-01-01T10:37:50.533Z
 221.217.145.43
+# massive-download.txt
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 5, 连接记录: 570, 种子: 29, 对方从报告者下载(to_peer_traffic): 857.6505914200097 GiB, 最近观测: 2027-01-01T10:46:41.33Z
+240e:348:560:ae00::/56
 
 # multi-dial.txt
 # 复查于 26/8/12 libtorrent/2.0.2.0 刷流 (17 条进度回退)
@@ -1672,9 +1678,10 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-8c60- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: e8-be14- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-81ed- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a207- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-8c60- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-b2af- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-88b9- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f8-b1c5- ClientName: Gopeed dev
