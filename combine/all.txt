@@ -1,4 +1,4 @@
-# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2027-01-01 06:31:21 UTC.
+# PBH-BTN/BTN-Collected-Rules, Licensed under CC-BY 4.0. Generated at 2027-01-01 07:31:19 UTC.
 # [START] Auto merged CIDR - IPV4: 24, IPV6: 52
 
 # concurrent-downloads-ips.txt
@@ -258,7 +258,7 @@
 # [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.2 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:35ab:fd00::/56
 # untrusted-ips.txt
-# [Sparkle3 不受信任投票] 封禁计数: 5, 不信任票数: 5, 合并记录数量: 1, BTN网络发送到此Peer流量: 5.5 GiB, BTN网络从此Peer获取流量: 0 B
+# [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 6.5 GiB, BTN网络从此Peer获取流量: 0 B
 2408:8256:35af:bd00::/56
 # untrusted-ips.txt
 # [Sparkle3 不受信任投票] 封禁计数: 6, 不信任票数: 6, 合并记录数量: 1, BTN网络发送到此Peer流量: 4.0 GiB, BTN网络从此Peer获取流量: 0 B
@@ -317,10 +317,10 @@
 # [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 1, 连接记录: 155, 种子: 1, 对方从报告者下载(to_peer_traffic): 911.4925538823009 GiB, 最近观测: 2027-01-01T05:01:29.911Z
 120.235.171.216
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 15, 连接记录: 650, 种子: 57, 对方从报告者下载(to_peer_traffic): 1.424899490765711 TiB, 最近观测: 2027-01-01T05:58:52.034Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 15, 连接记录: 663, 种子: 57, 对方从报告者下载(to_peer_traffic): 1.786392224252268 TiB, 最近观测: 2027-01-01T06:43:04.836Z
 123.180.82.71
 # massive-download.txt
-# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 44, 连接记录: 5785, 种子: 28, 对方从报告者下载(to_peer_traffic): 972.0335324211044 GiB, 最近观测: 2027-01-01T05:42:51.443Z
+# [Sparkle3 大量下载监测] 统计窗口: 1天, 报告者: 44, 连接记录: 5791, 种子: 28, 对方从报告者下载(to_peer_traffic): 972.0560111803933 GiB, 最近观测: 2027-01-01T06:46:51.41Z
 221.217.145.43
 
 # multi-dial.txt
@@ -1623,7 +1623,7 @@
 # manual-rules.txt
 # gopeed-dev.txt
 # [Sparkle3 手动规则] Gopeed 刷流（江苏/浙江）
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 6f-a396- ClientName: Gopeed dev
+# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: 94-b8ab- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: ff-81ed- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fe-a207- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-8c60- ClientName: Gopeed dev
@@ -1643,7 +1643,6 @@
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f6-820f- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: fc-84ec- ClientName: Gopeed dev
 # [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: f7-b3df- ClientName: Gopeed dev
-# [Sparkle3] Gopeed 家族特征识别: 采样数据: PeerId: aa-93f6- ClientName: Gopeed dev
 49.66.80.0/22
 
 # [Merged Comment]
